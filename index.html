@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phresh Barbers Townsville — Precision cuts in Hyde Park</title>
+<meta name="description" content="Family-owned barbershop in Hyde Park, Townsville. Precision fades, beard trims and good vibes. Book online with Timely.">
+<meta name="theme-color" content="#111110">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!--
+  CONCEPT NOTES (remove before launch)
+  - Verified from public listings: name, address, phone, Timely URL, Instagram, Facebook, rating (4.7 / 42+), hours (Tue–Fri 9:30–5:30, Sat 9–3).
+  - Prices below are SAMPLE placeholders: Timely's menu isn't publicly readable. Swap for the real menu.
+  - No stock photos are used on purpose: the real shop/cut photography from their Instagram will replace the illustrated panels.
+-->
+<style>
+:root{
+  --ink:#111110; --coal:#181715; --coal-2:#201e1b; --line:rgba(245,241,234,.12);
+  --cream:#F5F1EA; --cream-dim:rgba(245,241,234,.68); --brass:#C9A46B; --brass-deep:#a8854f;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif; --sans:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --wrap:1200px; --pad:clamp(20px,5vw,56px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;font-weight:600;color:var(--brass);display:flex;align-items:center;gap:14px}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--brass)}
+h1,h2,h3,.badge strong,.addr,.arch-cap,.card blockquote,.about p.big{font-variation-settings:"opsz" 40}
+h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.012em;line-height:1.06}
+h2{font-size:clamp(36px,5.2vw,64px);margin-top:18px}
+h2 em,h1 em{font-style:italic;color:var(--brass);font-weight:300}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;letter-spacing:.12em;text-transform:uppercase;padding:17px 30px;border-radius:2px;border:1px solid var(--brass);transition:.25s ease;cursor:pointer;font-family:var(--sans)}
+.btn-solid{background:var(--brass);color:var(--ink)}
+.btn-solid:hover{background:var(--cream);border-color:var(--cream)}
+.btn-ghost{color:var(--cream);border-color:rgba(245,241,234,.35)}
+.btn-ghost:hover{border-color:var(--brass);color:var(--brass)}
+.btn svg{width:16px;height:16px;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(17,17,16,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{font-family:var(--sans);font-weight:700;letter-spacing:.34em;font-size:15px;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.brand i{width:9px;height:26px;border-radius:5px;background:repeating-linear-gradient(135deg,var(--brass) 0 4px,var(--cream) 4px 8px,#3a3631 8px 12px);display:block}
+.brand b{color:var(--brass);font-weight:700}
+.links{display:flex;align-items:center;gap:38px}
+.links a:not(.btn){font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--cream-dim);transition:color .2s;position:relative}
+.links a:not(.btn):hover{color:var(--cream)}
+.links .btn{padding:12px 22px;font-size:12px}
+.burger{display:none;background:none;border:1px solid var(--line);width:44px;height:44px;border-radius:2px;cursor:pointer;color:var(--cream);align-items:center;justify-content:center}
+.burger span,.burger span::before,.burger span::after{display:block;width:18px;height:1.5px;background:currentColor;position:relative;transition:.25s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 600px at 82% 30%,rgba(201,164,107,.13),transparent 60%),var(--ink)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;padding-block:clamp(48px,7vw,96px) clamp(56px,7vw,100px);min-height:calc(100vh - 76px - 64px);min-height:min(820px,calc(100vh - 76px - 64px))}
+.rating{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--line);background:rgba(245,241,234,.04);padding:9px 18px 9px 14px;border-radius:99px;font-size:13px;font-weight:600;letter-spacing:.04em}
+.stars{color:var(--brass);letter-spacing:2px;font-size:14px}
+.rating span.sep{width:1px;height:14px;background:var(--line)}
+.rating em{font-style:normal;color:var(--cream-dim);font-weight:500}
+h1{font-size:clamp(50px,6.3vw,88px);margin:30px 0 28px;line-height:.98;letter-spacing:-.02em}
+.lead{max-width:520px;font-size:19px;color:var(--cream-dim)}
+.cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:40px}
+.where{margin-top:48px;display:flex;gap:28px;flex-wrap:wrap;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cream-dim);font-weight:600}
+.where span{display:flex;align-items:center;gap:10px}
+.where span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--brass)}
+
+.arch{position:relative;justify-self:end;width:min(100%,440px);aspect-ratio:3/4}
+.arch-body{position:absolute;inset:0;border-radius:999px 999px 6px 6px;background:linear-gradient(170deg,#25221e,#151412 70%);border:1px solid rgba(201,164,107,.45);overflow:hidden}
+.arch-body::before{content:"";position:absolute;inset:14px;border-radius:999px 999px 2px 2px;border:1px solid rgba(201,164,107,.22)}
+.pole{position:absolute;left:50%;top:14%;transform:translateX(-50%);width:84px;height:50%;border-radius:42px;background:repeating-linear-gradient(135deg,#C9A46B 0 22px,#F5F1EA 22px 44px,#2a2723 44px 66px);background-size:93px 93px;box-shadow:inset 10px 0 18px rgba(0,0,0,.35),inset -10px 0 18px rgba(0,0,0,.35),0 30px 80px rgba(201,164,107,.18);animation:spin 5s linear infinite}
+@keyframes spin{to{background-position:0 93px}}
+.pole::before,.pole::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:104px;height:26px;border-radius:13px;background:linear-gradient(#d9b985,#a8854f)}
+.pole::before{top:-14px}.pole::after{bottom:-14px}
+.arch-cap{position:absolute;left:0;right:0;bottom:34px;text-align:center;font-family:var(--serif);font-style:italic;font-weight:300;font-size:30px;color:var(--cream)}
+.arch-cap small{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-top:6px;font-weight:600}
+.badge{position:absolute;left:-46px;bottom:150px;background:var(--cream);color:var(--ink);padding:18px 22px;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.5);min-width:168px}
+.badge strong{font-family:var(--serif);font-size:46px;font-weight:400;line-height:1;display:flex;align-items:baseline;gap:6px}
+.badge strong span{font-size:18px;color:var(--brass-deep)}
+.badge small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#5b554c;margin-top:6px}
+.tag{position:absolute;right:-18px;top:46px;writing-mode:vertical-rl;font-size:11px;letter-spacing:.34em;text-transform:uppercase;font-weight:700;color:var(--brass);background:var(--ink);border:1px solid rgba(201,164,107,.45);padding:18px 9px;border-radius:2px}
+
+.marquee{border-block:1px solid var(--line);background:var(--coal);overflow:hidden;white-space:nowrap}
+.marquee .track{display:inline-flex;gap:48px;padding:20px 0;animation:slide 38s linear infinite}
+.marquee span{font-family:var(--serif);font-style:italic;font-weight:300;font-size:22px;color:var(--cream-dim);display:inline-flex;align-items:center;gap:48px}
+.marquee span::after{content:"✦";font-style:normal;color:var(--brass);font-size:12px}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+section{padding:clamp(72px,10vw,140px) 0}
+/* services */
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:64px}
+.sec-head p{max-width:380px;color:var(--cream-dim)}
+.menu{display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(40px,7vw,110px);border-top:1px solid var(--line)}
+.item{padding:30px 0;border-bottom:1px solid var(--line)}
+.item .row{display:flex;align-items:baseline;gap:14px}
+.item h3{font-size:27px;font-weight:400;letter-spacing:-.01em;line-height:1.15}
+.item .dots{flex:1;border-bottom:1px dotted rgba(245,241,234,.28);transform:translateY(-5px);min-width:20px}
+.item .price{font-family:var(--serif);font-size:27px;color:var(--brass)}
+.item p{color:var(--cream-dim);font-size:15.5px;margin-top:8px;max-width:400px}
+.menu-foot{margin-top:36px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.menu-foot small{color:var(--cream-dim);font-size:13px;max-width:520px}
+
+/* about */
+.about{background:var(--coal);border-block:1px solid var(--line)}
+.about .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.plate{position:relative;aspect-ratio:4/5;background:radial-gradient(circle at 30% 20%,#2c2823,#14130f 70%);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.disc{position:absolute;width:150%;aspect-ratio:1;left:-25%;top:-35%;border-radius:50%;background:repeating-linear-gradient(135deg,rgba(201,164,107,.16) 0 26px,transparent 26px 52px);border:1px solid rgba(201,164,107,.3);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 62%);mask-image:linear-gradient(180deg,#000 0%,transparent 62%)}
+.plate-top{position:absolute;top:28px;left:28px;right:28px;display:flex;justify-content:space-between;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.plate-mid{position:absolute;left:28px;right:28px;top:46%;font-family:var(--serif);font-size:clamp(40px,4.4vw,60px);line-height:1.02;letter-spacing:-.015em;font-variation-settings:"opsz" 40}
+.plate-mid em{color:var(--brass);font-weight:300}
+.plate .stamp{position:absolute;left:28px;bottom:28px;right:28px;display:flex;justify-content:space-between;align-items:flex-end;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--brass);font-weight:700}
+.plate .stamp b{font-family:var(--serif);font-size:34px;font-weight:300;letter-spacing:-.01em;text-transform:none;color:var(--cream);line-height:1}
+.about p.big{font-family:var(--serif);font-weight:300;font-size:clamp(22px,2.4vw,30px);line-height:1.35;color:var(--cream);margin:28px 0 38px;letter-spacing:-.01em}
+.about p.big em{color:var(--brass)}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.feat div{padding:26px 24px 26px 0;border-bottom:1px solid var(--line)}
+.feat div:nth-child(odd){border-right:1px solid var(--line);padding-right:28px}
+.feat div:nth-child(even){padding-left:28px}
+.feat b{font-family:var(--serif);font-weight:400;font-style:italic;color:var(--brass);font-size:15px}
+.feat h3{font-size:22px;margin:6px 0 6px;font-weight:400}
+.feat p{font-size:14.5px;color:var(--cream-dim);line-height:1.55}
+
+/* reviews */
+.reviews .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--coal);border:1px solid var(--line);padding:38px 32px 32px;border-radius:4px;display:flex;flex-direction:column;position:relative}
+.card::before{content:"“";position:absolute;top:6px;right:26px;font-family:var(--serif);font-size:110px;line-height:1;color:rgba(201,164,107,.22)}
+.card .stars{margin-bottom:22px}
+.card blockquote{font-family:var(--serif);font-weight:300;font-size:22px;line-height:1.38;letter-spacing:-.01em;flex:1}
+.card footer{all:unset;display:block;margin-top:30px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--cream-dim)}
+.card footer b{color:var(--cream);font-weight:700}
+.review-note{margin-top:28px;font-size:13px;color:var(--cream-dim);text-align:center}
+
+/* visit */
+.visit{background:var(--cream);color:var(--ink)}
+.visit .eyebrow{color:var(--brass-deep)}.visit .eyebrow::before{background:var(--brass-deep)}
+.visit h2 em{color:var(--brass-deep)}
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,100px);align-items:start;margin-top:56px}
+.addr{font-family:var(--serif);font-size:clamp(28px,3.2vw,40px);line-height:1.15;letter-spacing:-.015em}
+.addr small{display:block;font-family:var(--sans);font-size:14px;letter-spacing:.02em;color:#5b554c;margin-top:12px}
+.contact{margin:34px 0;display:grid;gap:0;border-top:1px solid rgba(17,17,16,.14)}
+.contact a{display:flex;justify-content:space-between;align-items:center;padding:17px 0;border-bottom:1px solid rgba(17,17,16,.14);font-weight:600;font-size:15.5px;transition:padding .2s,color .2s}
+.contact a span{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#6f685d;font-weight:700}
+.contact a:hover{padding-left:10px;color:var(--brass-deep)}
+.visit .btn-solid{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.visit .btn-solid:hover{background:var(--brass);border-color:var(--brass);color:var(--ink)}
+.visit .btn-ghost{color:var(--ink);border-color:rgba(17,17,16,.35)}
+.visit .btn-ghost:hover{border-color:var(--ink);background:var(--ink);color:var(--cream)}
+.hours{background:var(--ink);color:var(--cream);padding:40px 38px;border-radius:4px}
+.hours h3{font-size:28px;margin-bottom:6px}
+.hours .now{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--brass);display:flex;align-items:center;gap:10px;margin-bottom:24px}
+.hours .now::before{content:"";width:8px;height:8px;border-radius:50%;background:#7a746a}
+.hours .now.open::before{background:#7bc47f;box-shadow:0 0 0 4px rgba(123,196,127,.18)}
+.hours ul{list-style:none}
+.hours li{display:flex;justify-content:space-between;padding:14px 0;border-top:1px solid var(--line);font-size:16px;color:var(--cream-dim)}
+.hours li.today{color:var(--cream);font-weight:700}
+.hours li.today span:first-child::after{content:"Today";margin-left:12px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);background:var(--brass);padding:3px 8px;border-radius:2px;vertical-align:2px}
+.hours li.closed span:last-child{color:#8a8377}
+.hours small{display:block;margin-top:20px;font-size:12.5px;color:#8a8377}
+
+footer.site{background:var(--ink);padding:64px 0 36px}
+.foot{display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.foot p{color:var(--cream-dim);font-size:15px;max-width:320px;margin-top:18px}
+.foot nav{display:flex;gap:28px;flex-wrap:wrap;font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--cream-dim)}
+.foot nav a:hover{color:var(--brass)}
+.legal{margin-top:56px;padding-top:26px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8a8377}
+.legal a{color:var(--cream-dim);border-bottom:1px solid rgba(245,241,234,.25)}
+.legal a:hover{color:var(--brass);border-color:var(--brass)}
+
+@media (max-width:980px){
+  .hero .grid{grid-template-columns:1fr;gap:56px;min-height:0}
+  .arch{justify-self:center;width:min(86%,380px);margin-left:44px}
+  .menu,.about .grid,.visit .grid{grid-template-columns:1fr}
+  .reviews .cards{grid-template-columns:1fr}
+  .plate{aspect-ratio:16/11}
+}
+@media (max-width:820px){
+  .burger{display:inline-flex}
+  .links{position:absolute;left:0;right:0;top:76px;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);border-bottom:1px solid var(--line);padding:8px var(--pad) 28px;display:none}
+  .links.open{display:flex}
+  .links a:not(.btn){padding:18px 0;border-bottom:1px solid var(--line);font-size:14px}
+  .links .btn{margin-top:22px;justify-content:center;padding:17px}
+  .nav > .btn-mini{display:inline-flex}
+}
+.btn-mini{display:none;padding:11px 16px;font-size:11px;margin-left:auto;margin-right:12px}
+@media (max-width:560px){
+  body{font-size:16px}
+  .brand{letter-spacing:.22em;font-size:13px}
+  .brand i{height:22px}
+  .cta .btn{flex:1 1 100%;justify-content:center}
+  .badge{left:-30px;top:30%;bottom:auto;min-width:0;padding:14px 16px}
+  .badge strong{font-size:36px}
+  .tag{right:-8px}
+  .pole{top:11%;height:42%;width:70px}
+  .pole::before,.pole::after{width:88px}
+  .arch-cap{font-size:25px;bottom:26px}
+  .arch{margin-left:30px;width:78%}
+  .plate{aspect-ratio:auto;min-height:400px}
+  .plate-mid{top:34%;font-size:40px}
+  .feat{grid-template-columns:1fr}
+  .feat div:nth-child(odd){border-right:0;padding-right:0}
+  .feat div:nth-child(even){padding-left:0}
+  .item h3,.item .price{font-size:23px}
+  .hours{padding:30px 22px}
+  .legal{flex-direction:column}
+  .where{gap:12px 22px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Phresh Barbers home"><i></i><span>PHRESH <b>BARBERS</b></span></a>
+    <a class="btn btn-solid btn-mini" href="https://bookings.gettimely.com/phreshbarbers/bb/book" target="_blank" rel="noopener">Book Now</a>
+    <button class="burger" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a class="btn btn-solid" href="https://bookings.gettimely.com/phreshbarbers/bb/book" target="_blank" rel="noopener">Book Now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap grid">
+    <div>
+      <div class="rating" aria-label="Rated 4.7 out of 5 from over 42 reviews">
+        <span class="stars">★★★★★</span><b>4.7</b><span class="sep"></span><em>42+ reviews · Hyde Park</em>
+      </div>
+      <h1>Stay <em>Phresh.</em><br>Leave sharper.</h1>
+      <p class="lead">Family-owned barbers on Charters Towers Road. Precision fades, clean beard work and old &amp; new style cuts, with good music, good vibes and a chair that's actually worth the wait.</p>
+      <div class="cta">
+        <a class="btn btn-solid" href="https://bookings.gettimely.com/phreshbarbers/bb/book" target="_blank" rel="noopener">Book Now <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#services">View Services</a>
+      </div>
+      <div class="where"><span>Hyde Park, Townsville</span><span>Tue – Sat</span><span>Family owned</span></div>
+    </div>
+    <div class="arch" aria-hidden="true">
+      <div class="arch-body">
+        <div class="pole"></div>
+        <div class="arch-cap">Good vibes,<br>Phresh cuts<small>Townsville · QLD</small></div>
+      </div>
+      <div class="badge"><strong>4.7<span>★</span></strong><small>Google rating</small></div>
+      <div class="tag">Family Owned</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>Skin fades</span><span>Beard trims</span><span>Classic cuts</span><span>Kids cuts</span><span>Good music</span><span>Clean &amp; welcoming</span><span>Family owned</span>
+  <span>Skin fades</span><span>Beard trims</span><span>Classic cuts</span><span>Kids cuts</span><span>Good music</span><span>Clean &amp; welcoming</span><span>Family owned</span>
+</div></div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">The Menu</div><h2>Services <em>&amp; pricing</em></h2></div>
+      <p>Straightforward cuts, done properly. Book your chair online in under a minute.</p>
+    </div>
+    <div class="menu">
+      <div>
+        <div class="item"><div class="row"><h3>Skin Fade</h3><span class="dots"></span><span class="price">$40</span></div><p>Tight, seamless blend, finished with a crisp line-up.</p></div>
+        <div class="item"><div class="row"><h3>Classic Haircut</h3><span class="dots"></span><span class="price">$38</span></div><p>Scissor or clipper cut, shaped to suit you.</p></div>
+        <div class="item"><div class="row"><h3>Buzz Cut</h3><span class="dots"></span><span class="price">$25</span></div><p>One length, clean edges, in and out.</p></div>
+      </div>
+      <div>
+        <div class="item"><div class="row"><h3>Beard Trim</h3><span class="dots"></span><span class="price">$22</span></div><p>Shaped, balanced and tidied to your face.</p></div>
+        <div class="item"><div class="row"><h3>Cut &amp; Beard</h3><span class="dots"></span><span class="price">$58</span></div><p>The full reset: haircut and beard in one sitting.</p></div>
+        <div class="item"><div class="row"><h3>Kids Cut</h3><span class="dots"></span><span class="price">$30</span></div><p>Patient, careful barbers. Little clients welcome.</p></div>
+      </div>
+    </div>
+    <div class="menu-foot">
+      <small>Concept pricing shown. The final menu will mirror your live Timely services and prices.</small>
+      <a class="btn btn-ghost" href="https://bookings.gettimely.com/phreshbarbers/bb/book" target="_blank" rel="noopener">See live availability</a>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="wrap grid">
+    <div class="plate" aria-hidden="true">
+      <div class="disc"></div>
+      <div class="plate-top"><span>Hyde Park</span><span>Townsville</span></div>
+      <div class="plate-mid">Precision<br><em>is the&nbsp;craft.</em></div>
+      <div class="stamp"><span>215 Charters<br>Towers Rd</span><b>4.7 ★</b></div>
+    </div>
+    <div>
+      <div class="eyebrow">The Shop</div>
+      <h2>A neighbourhood chair, <em>done properly.</em></h2>
+      <p class="big">Phresh Barbers is a family-owned shop in Hyde Park where <em>precision</em> isn't a slogan. Take your time in the chair, pick the playlist you'd pick yourself, and walk out looking like the best version of you.</p>
+      <div class="feat">
+        <div><b>01</b><h3>Precision fades</h3><p>Clean blends and sharp lines on every cut, from skin fades to classic tapers.</p></div>
+        <div><b>02</b><h3>Beard work</h3><p>Trims shaped carefully to your face, not rushed through.</p></div>
+        <div><b>03</b><h3>Attentive barbers</h3><p>Real conversation about what you want, including for kids and first-timers.</p></div>
+        <div><b>04</b><h3>Music &amp; atmosphere</h3><p>Good music, a clean space and a welcoming vibe from the moment you walk in.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="reviews">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Word on the street</div><h2>Rated <em>4.7</em> by Townsville</h2></div>
+      <p>Over 42 customer reviews praising the precision, the people and the space.</p>
+    </div>
+    <div class="cards">
+      <figure class="card"><div class="stars">★★★★★</div><blockquote>Best cuts in Townsville… the best haircut I have ever had, and the barbers were super friendly.</blockquote><footer><b>Riley</b> · Customer review</footer></figure>
+      <figure class="card"><div class="stars">★★★★★</div><blockquote>Absolutely awesome space! From the music to the staff, service and skill. True artists.</blockquote><footer><b>Sarah-Louise</b> · Customer review</footer></figure>
+      <figure class="card"><div class="stars">★★★★★</div><blockquote>Proper time, care and precision spent on my son's hair. I highly recommend!</blockquote><footer><b>Imogen P.</b> · Customer review</footer></figure>
+    </div>
+    <p class="review-note">Excerpts from public customer reviews, lightly trimmed.</p>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <div class="eyebrow">Visit</div>
+    <h2>Come in for a <em>Phresh</em> cut.</h2>
+    <div class="grid">
+      <div>
+        <div class="addr">215 Charters Towers Road<br>Hyde Park, Townsville<br>QLD 4812<small>On Charters Towers Road, Hyde Park.</small></div>
+        <div class="contact">
+          <a href="tel:+61744269625"><span>Call</span>(07) 4426 9625</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Phresh+Barbers+Townsville+215+Charters+Towers+Rd+Mysterton+QLD+4812" target="_blank" rel="noopener"><span>Directions</span>Open in Google Maps</a>
+          <a href="https://www.instagram.com/phreshbarberstsv" target="_blank" rel="noopener"><span>Instagram</span>@phreshbarberstsv</a>
+          <a href="https://facebook.com/109985507508062" target="_blank" rel="noopener"><span>Facebook</span>Phresh Barbers Townsville</a>
+        </div>
+        <a class="btn btn-solid" href="https://bookings.gettimely.com/phreshbarbers/bb/book" target="_blank" rel="noopener">Book on Timely <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="hours">
+        <h3>Opening hours</h3>
+        <div class="now" id="now">Brisbane time</div>
+        <ul id="hours">
+          <li data-d="1" class="closed"><span>Monday</span><span>Closed</span></li>
+          <li data-d="2"><span>Tuesday</span><span>9:30am – 5:30pm</span></li>
+          <li data-d="3"><span>Wednesday</span><span>9:30am – 5:30pm</span></li>
+          <li data-d="4"><span>Thursday</span><span>9:30am – 5:30pm</span></li>
+          <li data-d="5"><span>Friday</span><span>9:30am – 5:30pm</span></li>
+          <li data-d="6"><span>Saturday</span><span>9:00am – 3:00pm</span></li>
+          <li data-d="0" class="closed"><span>Sunday</span><span>Closed</span></li>
+        </ul>
+        <small>Bookings recommended. Hours as per public listings; confirm on Timely.</small>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot">
+      <div><a class="brand" href="#top"><i></i><span>PHRESH <b>BARBERS</b></span></a><p>Family-owned barbershop in Hyde Park, Townsville. Good vibes &amp; Phresh cuts.</p></div>
+      <nav aria-label="Footer"><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#visit">Visit</a><a href="https://www.instagram.com/phreshbarberstsv" target="_blank" rel="noopener">Instagram</a><a href="https://facebook.com/109985507508062" target="_blank" rel="noopener">Facebook</a></nav>
+    </div>
+    <div class="legal"><span>© Phresh Barbers Townsville. Concept mockup.</span><span>Homepage concept by <a href="https://pranilveer.vercel.app" target="_blank" rel="noopener">Pranil Veer · pranilveer.vercel.app</a></span></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var b=document.querySelector('.burger'),l=document.getElementById('links');
+  function set(o){l.classList.toggle('open',o);b.setAttribute('aria-expanded',o)}
+  b.addEventListener('click',function(){set(!l.classList.contains('open'))});
+  l.addEventListener('click',function(e){if(e.target.tagName==='A')set(false)});
+  // open/closed + today (Townsville = Australia/Brisbane, no DST)
+  try{
+    var p=new Intl.DateTimeFormat('en-AU',{timeZone:'Australia/Brisbane',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
+    var g=function(t){return p.filter(function(x){return x.type===t})[0].value};
+    var map={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6},d=map[g('weekday')],m=(+g('hour')%24)*60+(+g('minute'));
+    var hrs={2:[570,1050],3:[570,1050],4:[570,1050],5:[570,1050],6:[540,900]};
+    var li=document.querySelector('#hours li[data-d="'+d+'"]');if(li)li.classList.add('today');
+    var n=document.getElementById('now'),o=hrs[d]&&m>=hrs[d][0]&&m<hrs[d][1];
+    n.textContent=o?'Open now':'Closed right now';n.classList.toggle('open',!!o);
+  }catch(e){console.error('hours js',e&&e.message)}
+})();
+</script>
+</body>
+</html>
